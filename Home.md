@@ -1,5 +1,10 @@
 SigFW project contains the open-source implementation of the SS7 Firewall and Diameter Firewall.
 
+# SigFW introduction
+* [SigFW BlackHat USA 2017 Presentation](https://github.com/P1sec/SigFW/raw/master/docs/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks.pdf)
+* [SigFW BlackHat USA 2017 Whitepaper](https://github.com/P1sec/SigFW/raw/master/docs/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks-wp.pdf)
+
+
 # Open SS7 Firewall
 * Build in Java Maven
 * Using free Telestax Mobicent/Restcomm jSS7
