@@ -2,7 +2,7 @@ SigFW project contains the open-source implementation of the SS7 Firewall and Di
 
 # SigFW introduction
 * [SigFW BlackHat USA 2017 Presentation](https://www.blackhat.com/docs/us-17/wednesday/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks.pdf)
-* [SigFW BlackHat USA 2017 Whitepaper](hhttps://www.blackhat.com/docs/us-17/wednesday/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks-wp.pdf)
+* [SigFW BlackHat USA 2017 Whitepaper](https://www.blackhat.com/docs/us-17/wednesday/us-17-Kacer-SS7-Attacker-Heaven-Turns-Into-Riot-How-To-Make-Nation-State-And-Intelligence-Attackers-Lives-Much-Harder-On-Mobile-Networks-wp.pdf)
 
 
 # Open SS7 Firewall
