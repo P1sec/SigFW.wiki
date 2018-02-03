@@ -2,7 +2,7 @@
 
 ## Build SS7FW
 ```
-cd ./SigFW/ss7fw/ss7fw.ss7fw-core_jar_1.0.0-SNAPSHOT/
+cd ./SigFW/sigfw/sigfw.sigfw/
 mvn clean install -Dmaven.test.skip=true
 ```
 
@@ -26,12 +26,12 @@ mvn exec:java -Dexec.mainClass="ss7fw.SS7Server"
 
 ## Check logs
 ```
-tail -f ./SigFW/ss7fw/ss7fw.ss7fw-core_jar_1.0.0-SNAPSHOT/ss7fw.log
+tail -f ./SigFW/sigfw/sigfw.sigfw/ss7fw.log
 ```
 
 ## Replay pcap
 ```
-cd ./SigFW/ss7fw/ss7fw.ss7fw-core_jar_1.0.0-SNAPSHOT/input
+cd ./SigFW/sigfw/sigfw.sigfw/input
 mkfifo pipe
 
 tshark -r sigtran.pcap -T ek -x -j " " -l > sigtran.json
@@ -68,7 +68,7 @@ Similar functionality and commands
 
 ## Build DiameterFW
 ```
-cd ./SigFW/diameterfw/diameterfw.diameterfw-core_jar_1.0.0-SNAPSHOT/
+cd ./SigFW/sigfw/sigfw.sigfw/
 mvn clean install -Dmaven.test.skip=true
 ```
 
@@ -92,12 +92,12 @@ mvn exec:java -Dexec.mainClass="diameterfw.DiameterServer"
 
 ## Check logs
 ```
-tail -f ./SigFW/diameterfw/diameterfw.diameterfw-core_jar_1.0.0-SNAPSHOT/diameterfw.log
+tail -f ./SigFW/sigfw/sigfw.sigfw/diameterfw.log
 ```
 
 ## Replay pcap
 ```
-cd ./SigFW/diameterfw/diameterfw.diameterfw-core_jar_1.0.0-SNAPSHOT/input
+cd ./SigFW/sigfw/sigfw.sigfw/input
 mkfifo pipe
 
 tshark -r diameter.pcap -T ek -x -j " " -l > diameter.json
