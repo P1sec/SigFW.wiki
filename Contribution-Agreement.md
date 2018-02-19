@@ -1,5 +1,3 @@
-# Contribution Agreement
-
 Before submitting a patch or committing directly to a project’s source code repository, please read either the Individual or the Corporate Contributor License Agreement (CLA). By submitting a patch you accept the bellow agreement.
 
 # Individual Agreement
