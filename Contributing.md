@@ -1,5 +1,3 @@
-# Contributing
-
 The main goal of this research project is to help to improve and straighten the security and privacy of telecommunication service worldwide. If you share with us this goal than your contribution here is more than welcome. We would welcome and thanks for submitting your ideas, issues or code contribution to us. 
 
 We still identify the way forward and how to enhance and improve the current solution. We will more than happy accept any contributions and ideas mainly in the following areas but not limited only to:
