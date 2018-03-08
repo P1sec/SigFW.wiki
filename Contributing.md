@@ -6,7 +6,7 @@ We still identify the way forward and how to improve the current solution. We wi
 * UI
 * Performance testing and benchmarking module. Able to repeatedly benchmark the performance
 * Unit tests improvements
-* Research & Development improvements related to generic telecom signalling and security
+* Research & Development improvements related to telecom signalling security
 * Research & Development improvements related to firewall filtering, integrity and confidentiality protection
 * Machine Learning research ideas and code contribution
 * Code review, cleanup, refactoring
