@@ -7,7 +7,7 @@ mvn clean install -Dmaven.test.skip=true
 ```
 
 ## Generate Jetty keystore
-The ss7fw_keystore file is required in SigFW/sigfw/sigfw.sigfw directory (where is located pom.xml).
+The <b>ss7fw_keystore</b> file is required in SigFW/sigfw/sigfw.sigfw directory (where is located pom.xml).
 The keystore can be generated according to following instructions https://www.eclipse.org/jetty/documentation/9.4.x/configuring-ssl.html.
 
 ## Run SS7FW
@@ -77,7 +77,7 @@ mvn clean install -Dmaven.test.skip=true
 ```
 
 ## Generate Jetty keystore
-The diameterfw_keystore file is required in SigFW/sigfw/sigfw.sigfw directory (where is located pom.xml).
+The <b>diameterfw_keystore</b> file is required in SigFW/sigfw/sigfw.sigfw directory (where is located pom.xml).
 The keystore can be generated according to following instructions https://www.eclipse.org/jetty/documentation/9.4.x/configuring-ssl.html.
 
 ## Run DiameterFW
