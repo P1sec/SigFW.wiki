@@ -1,3 +1,15 @@
+# sigFW
+## Pre-requisities
+### JDK
+The latest code in master branch is using JDK 10
+
+The SigFW v1.1-beta, SigFW v1.0-beta releases are using JDK 1.7
+
+### Dependancies
+The latest code in master branch contains two maven projects.
+
+The <b>SigFW_interface</b> project need to be built before <b>SigFW</b> project.
+
 # SS7FW
 
 ## Build SS7FW
@@ -10,7 +22,7 @@ mvn clean install -Dmaven.test.skip=true
 The <b>ss7fw_keystore</b> file is required in SigFW/sigfw/sigfw.sigfw directory (where is located pom.xml).
 The keystore can be generated according to following instructions https://www.eclipse.org/jetty/documentation/9.4.x/configuring-ssl.html.
 
-Change the keystore password in setKeyStorePassword and setKeyManagerPassword in DiameterFirewall.java.
+Change the keystore password in setKeyStorePassword and setKeyManagerPassword in SS7Firewall.java.
 
 ## Run SS7FW
 To run SS7FW on the localhost all the following components need to be started
@@ -82,7 +94,7 @@ mvn clean install -Dmaven.test.skip=true
 The <b>diameterfw_keystore</b> file is required in SigFW/sigfw/sigfw.sigfw directory (where is located pom.xml).
 The keystore can be generated according to following instructions https://www.eclipse.org/jetty/documentation/9.4.x/configuring-ssl.html.
 
-Change the keystore password in setKeyStorePassword and setKeyManagerPassword in SS7Firewall.java.
+Change the keystore password in setKeyStorePassword and setKeyManagerPassword in DiameterFirewall.java.
 
 ## Run DiameterFW
 To run DiameterFW on the localhost all the following components need to be started
