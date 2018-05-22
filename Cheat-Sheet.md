@@ -10,6 +10,22 @@ The latest code in master branch contains two maven projects.
 
 The <b>SigFW_interface</b> project need to be built before <b>SigFW</b> project.
 
+### Installing pre-requirements (master branch)
+```
+# Instal Oracle JDK 10
+sudo apt-get install oracle-java10-installer
+sudo apt install oracle-java10-set-default
+
+# Download netbeans 
+# from http://bits.netbeans.org/download/trunk/nightly/latest/
+bash ./netbeans-trunk-nightly-201804200002-javase-linux.sh
+
+# Install maven and jSS7, jDiameter pre-requirements
+https://github.com/RestComm/jss7/wiki/Build-jSS7-from-Source
+
+# Install lib sctp
+sudo apt-get install libsctp-dev lksctp-tools
+```
 # SS7FW
 
 ## Build SS7FW
