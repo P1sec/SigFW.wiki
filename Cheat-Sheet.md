@@ -10,9 +10,11 @@ The latest code in master branch contains two maven projects.
 
 The <b>SigFW_interface</b> project need to be built before <b>SigFW</b> project.
 
-### Installing pre-requirements (master branch)
+### Installing pre-requirements
+For Ubuntu and for SigFW master branch:
 ```
 # Install Oracle JDK 10
+sudo add-apt-repository ppa:linuxuprising/java
 sudo apt-get install oracle-java10-installer
 sudo apt install oracle-java10-set-default
 
