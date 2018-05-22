@@ -12,7 +12,7 @@ The <b>SigFW_interface</b> project need to be built before <b>SigFW</b> project.
 
 ### Installing pre-requirements (master branch)
 ```
-# Instal Oracle JDK 10
+# Install Oracle JDK 10
 sudo apt-get install oracle-java10-installer
 sudo apt install oracle-java10-set-default
 
