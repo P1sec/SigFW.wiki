@@ -1,4 +1,4 @@
-# sigFW
+# SigFW
 ## Pre-requisities
 ### JDK
 The latest code in master branch is using JDK 10
