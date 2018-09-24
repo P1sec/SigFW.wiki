@@ -176,3 +176,13 @@ The Diameter firewall by default uses SCTP. The TCP can be enabled by passing "t
 For Client and Server implementation comment out the following SCTP extensions in the `client-jdiameter-config.xml` and `server-jdiameter-config.xml` files located in `./src/main/resources` and re-build the project:
 * `<!-- <Connection value="org.jdiameter.client.impl.transport.sctp.SCTPClientConnection" /> -->`
 * `<!-- <NetworkGuard value="org.jdiameter.server.impl.io.sctp.NetworkGuard" /> -->`
+
+## Configuring Diameter Client Server
+The Diameter Client and servers are configured differently than SS7 client and server and this is not done from the source code. For the configuration files `client-jdiameter-config.xml` and `server-jdiameter-config.xml` are located in `./src/main/resources`. After the files modification re-build the project.
+
+
+The files contain configuration of IP addresses, ports, Diameter links and Diameter realms. This is important to maintain proper configuration that the Client and Server is correctly sending the diameter CER/CEA messages.
+
+## Diameter Links consideration
+Please note that the DiameterFW is transparent towards the CER/CEA messages and does not itself initiate or answer them. So the client and server should properly handle them.
+
