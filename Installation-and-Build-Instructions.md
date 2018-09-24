@@ -168,3 +168,11 @@ Delete sigfw.last before starting DiameterFW
 ```
 https://<host>:8443/diameterfw_api/1.0/get_status
 ```
+
+## TCP instead of SCTP in the Diameter Firewall
+The Diameter firewall by default uses SCTP. The TCP can be enabled by passing "tcp" argument to the DiameterFirewall program or by changing directly the code in the `DiameterFirewall.java` by setting `ipChannelType = IpChannelType.TCP;`.
+
+
+For Client and Server implementation comment out the following SCTP extensions in the `client-jdiameter-config.xml` and `server-jdiameter-config.xml` files located in `./src/main/resources` and re-build the project:
+* `<!-- <Connection value="org.jdiameter.client.impl.transport.sctp.SCTPClientConnection" /> -->`
+* `<!-- <NetworkGuard value="org.jdiameter.server.impl.io.sctp.NetworkGuard" /> -->`
