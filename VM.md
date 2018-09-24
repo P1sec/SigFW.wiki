@@ -2,6 +2,7 @@ Ubuntu pre-built VM can be obtained from contact@p1sec.com
 
 VM is packaged including the following:
 * SS7FW
+* DiameterFW
 * tshark + Elasticsearch
 
 The SSH banner in the VM includes the quick instruction how to use the VM:
