@@ -8,7 +8,11 @@ The SigFW v1.1-beta, SigFW v1.0-beta releases are using JDK 1.7
 ### Dependancies
 The latest code in master branch contains two maven projects.
 
-The <b>SigFW_interface</b> project need to be built before <b>SigFW</b> project.
+The <b>SigFW_interface</b> project need to be built before <b>SigFW</b> project:
+```
+cd ./SigFW/sigfw/sigfw_interface/
+mvn clean install -Dmaven.test.skip=true
+```
 
 ### Installing pre-requirements
 For Ubuntu and for SigFW master branch:
