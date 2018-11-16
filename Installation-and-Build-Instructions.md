@@ -18,9 +18,7 @@ mvn clean install -Dmaven.test.skip=true
 For Ubuntu and for SigFW master branch:
 ```
 # Install Oracle JDK 10
-sudo add-apt-repository ppa:linuxuprising/java
-sudo apt-get install oracle-java10-installer
-sudo apt install oracle-java10-set-default
+# Manually download and install JDK10
 
 # Download netbeans 
 # from http://bits.netbeans.org/download/trunk/nightly/latest/
