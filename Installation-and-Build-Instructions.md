@@ -25,7 +25,7 @@ sudo vi /var/lib/snapd/desktop/applications/netbeans_netbeans.desktop
 # add jdk home to the following line
 Exec=env BAMF_DESKTOP_FILE_HINT=/var/lib/snapd/desktop/applications/netbeans_netbeans.desktop /snap/bin/netbeans --jdkhome /usr/lib/jvm/jdk-11.0.2/ %F
 
-# or alternatively run netbeans from CLI by using following command
+# Alternatively run netbeans from CLI by using following command
 netbeans --jdkhome /usr/lib/jvm/jdk-11.0.2/
 
 
