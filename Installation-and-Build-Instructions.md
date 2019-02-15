@@ -1,8 +1,9 @@
 # SigFW
 ## Pre-requisities
 ### JDK
-The latest code in master branch is using JDK 10
+The latest code in master branch is using JDK 11
 
+The SigFW v1.2-beta, SigFW releases is using JDK 10
 The SigFW v1.1-beta, SigFW v1.0-beta releases are using JDK 1.7
 
 ### Dependancies
@@ -15,16 +16,26 @@ mvn clean install -Dmaven.test.skip=true
 ```
 
 ### Installing pre-requirements
-For Ubuntu and for SigFW master branch:
+For Ubuntu 18.04 LTS and for SigFW master branch:
 ```
-# Install Oracle JDK 10
-# Manually download and install JDK10
+# Manually download the JDK11 from Oracle web page
+https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html
+# Install the JDK 11
+sudo dpkg -i jdk-11.0.2_linux-x64_bin.deb
 
-# Download netbeans 
-# from http://bits.netbeans.org/download/trunk/nightly/latest/
-bash ./netbeans-trunk-nightly-201804200002-javase-linux.sh
+# Download and install netbeans 
+sudo snap install netbeans --classic
 
-# Install maven and jSS7, jDiameter pre-requirements
+# Configure JDK path for netbeans desktop launcher
+sudo vi /var/lib/snapd/desktop/applications/netbeans_netbeans.desktop
+# add jdk home to the following line
+Exec=env BAMF_DESKTOP_FILE_HINT=/var/lib/snapd/desktop/applications/netbeans_netbeans.desktop /snap/bin/netbeans **--jdkhome /usr/lib/jvm/jdk-11.0.2/** %F
+
+# or alternatively run netbeans from CLI by using following command
+netbeans --jdkhome /usr/lib/jvm/jdk-11.0.2/
+
+
+# Install maven and jSS7, jDiameter pre-requirements (follow steps 2,3,4,5,6)
 https://github.com/RestComm/jss7/wiki/Build-jSS7-from-Source
 
 # Install lib sctp
