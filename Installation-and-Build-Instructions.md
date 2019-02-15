@@ -35,7 +35,7 @@ Exec=env BAMF_DESKTOP_FILE_HINT=/var/lib/snapd/desktop/applications/netbeans_net
 netbeans --jdkhome /usr/lib/jvm/jdk-11.0.2/
 
 
-# Install maven and jSS7, jDiameter pre-requirements (follow steps 2,3,4,5,6)
+# Install maven and jSS7, jDiameter pre-requirements (follow steps: 2, 3, 4, 5, 6)
 https://github.com/RestComm/jss7/wiki/Build-jSS7-from-Source
 
 # Install lib sctp
