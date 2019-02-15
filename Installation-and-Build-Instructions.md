@@ -6,18 +6,12 @@ The latest code in master branch is using JDK 11
 * The SigFW v1.2-beta, SigFW releases is using JDK 10
 * The SigFW v1.1-beta, SigFW v1.0-beta releases are using JDK 1.7
 
-### Dependancies
-The latest code in master branch contains two maven projects.
-
-The <b>SigFW_interface</b> project need to be built before <b>SigFW</b> project:
-```
-cd ./SigFW/sigfw/sigfw_interface/
-mvn clean install -Dmaven.test.skip=true
-```
-
 ### Installing pre-requirements
 For Ubuntu 18.04 LTS and for SigFW master branch:
 ```
+# Install maven
+sudo apt-get install maven
+
 # Manually download the JDK11 from Oracle web page
 https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html
 # Install the JDK 11
@@ -41,6 +35,16 @@ https://github.com/RestComm/jss7/wiki/Build-jSS7-from-Source
 # Install lib sctp
 sudo apt-get install libsctp-dev lksctp-tools
 ```
+
+### Dependancies
+The latest code in master branch contains two maven projects.
+
+The <b>SigFW_interface</b> project need to be built before <b>SigFW</b> project:
+```
+cd ./SigFW/sigfw/sigfw_interface/
+mvn clean install -Dmaven.test.skip=true
+```
+
 # SS7FW
 
 ## Build SS7FW
