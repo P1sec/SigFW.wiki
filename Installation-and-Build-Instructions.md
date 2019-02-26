@@ -102,12 +102,12 @@ Optionally modify EncryptionTest.java before
 ```
 mvn exec:java -Dexec.mainClass="ss7fw.tests.EncryptionTest"
 ```
-Copy paste Private Key and Public Key in Base64 encoding into sigfw.json
+Copy paste Private Key and Public Key in Base64 encoding into ss7fw.json
 
 ## Edit config
-Edit sigfw.json
+Edit ss7fw.json
 
-Delete sigfw.last before starting SS7FW
+Delete ss7fw.last before starting SS7FW
 
 ## SS7FW API
 ```
@@ -174,12 +174,12 @@ Optionally modify EncryptionTest.java before
 ```
 mvn exec:java -Dexec.mainClass="diameterfw.tests.EncryptionTest"
 ```
-Copy paste Private Key and Public Key in Base64 encoding into sigfw.json
+Copy paste Private Key and Public Key in Base64 encoding into diameterfw.json
 
 ## Edit config
-Edit sigfw.json
+Edit diameterfw.json
 
-Delete sigfw.last before starting DiameterFW
+Delete diameterfw.last before starting DiameterFW
 
 ## DiameterFW API
 ```
