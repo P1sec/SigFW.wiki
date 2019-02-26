@@ -105,7 +105,7 @@ mvn exec:java -Dexec.mainClass="ss7fw.tests.EncryptionTest"
 Copy paste Private Key and Public Key in Base64 encoding into ss7fw.json
 
 ## Edit config
-Edit ss7fw.json
+Edit [ss7fw.json](https://github.com/P1sec/SigFW/blob/master/sigfw/sigfw.sigfw/ss7fw.json)
 
 Delete ss7fw.last before starting SS7FW
 
@@ -177,7 +177,7 @@ mvn exec:java -Dexec.mainClass="diameterfw.tests.EncryptionTest"
 Copy paste Private Key and Public Key in Base64 encoding into diameterfw.json
 
 ## Edit config
-Edit diameterfw.json
+Edit [diameterfw.json](https://github.com/P1sec/SigFW/blob/master/sigfw/sigfw.sigfw/diameterfw.json)
 
 Delete diameterfw.last before starting DiameterFW
 
