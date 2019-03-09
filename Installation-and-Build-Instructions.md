@@ -3,6 +3,7 @@
 ### JDK
 The latest code in master branch is using JDK 11
 
+* The SigFW v1.3-beta, SigFW releases is using JDK 11
 * The SigFW v1.2-beta, SigFW releases is using JDK 10
 * The SigFW v1.1-beta, SigFW v1.0-beta releases are using JDK 1.7
 
