@@ -24,7 +24,7 @@ sudo snap install netbeans --classic
 # Configure JDK path for netbeans desktop launcher
 sudo vi /var/lib/snapd/desktop/applications/netbeans_netbeans.desktop
 # add jdk home to the following line
-Exec=env BAMF_DESKTOP_FILE_HINT=/var/lib/snapd/desktop/applications/netbeans_netbeans.desktop /snap/bin/netbeans --jdkhome /usr/lib/jvm/jdk-11.0.2/ %F
+Exec=env BAMF_DESKTOP_FILE_HINT=/var/lib/snapd/desktop/applications/netbeans_netbeans.desktop /snap/bin/netbeans --jdkhome /usr/lib/jvm/jdk-11.0.2/ -J-Xmx4G -J-Xms4G %F
 
 # Alternatively run netbeans from CLI by using following command
 netbeans --jdkhome /usr/lib/jvm/jdk-11.0.2/
